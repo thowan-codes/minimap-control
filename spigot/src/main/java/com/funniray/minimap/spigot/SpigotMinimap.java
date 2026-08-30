@@ -28,6 +28,7 @@ public final class SpigotMinimap extends JavaPlugin {
         this.adventure = BukkitAudiences.create(this);
         getServer().getPluginManager().registerEvents(main, this);
         main.enableSelf();
+        main.registerClientLoadedWorldHandler();
 
         try {
             this.viaHook = new ViaHook();
